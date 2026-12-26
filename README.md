@@ -97,6 +97,13 @@ Durante su desarrollo puse en práctica:
 
 Versión 1.0 — Desarrollo inicial finalizado.
 
+## Aplicación online
+
+Podés utilizar MargenPro gratuitamente desde
+tu computadora o celular, sin necesidad de instalar nada.
+
+[Acceder a MargenPro](https://margenpro.streamlit.app/)
+
 ## Autor
 
 Exequiel Salinas
