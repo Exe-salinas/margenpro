@@ -1,0 +1,2 @@
+streamlit==1.68.0
+colorama==0.4.6

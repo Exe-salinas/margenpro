@@ -1,0 +1,544 @@
+
+/* ==================================================
+   1. IMPORTACIONES
+   ================================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded');
+
+
+/* ==================================================
+   2. VARIABLES CSS
+   ================================================== */
+
+:root {
+    --color-primario: light-dark(#2563EB, #3B82F6);
+    --color-primario-hover: light-dark(#1D4ED8, #2563EB);
+    --color-secundario: light-dark(#64748B, #CBD5E1);
+    --color-borde: light-dark(#94A3B8, #475569);
+    --color-exito: light-dark(#16A34A, #108f3f);
+    --color-hover-suave: light-dark(#DBEAFE, #1E3A5F);
+
+    --radio-borde: 12px;
+    --espaciado: 16px;
+}
+
+
+/* ==================================================
+   3. ESTILOS GENERALES
+   ================================================== */
+
+/* Fondo de la aplicación */
+
+.stApp {
+    background-image:
+        radial-gradient(
+            ellipse at 0% 20%,
+            light-dark(#DBEAFE, #172B46),
+            transparent 35%
+        ),
+        radial-gradient(
+            ellipse at 100% 80%,
+            light-dark(#DCFCE7, #12352C),
+            transparent 35%
+        );
+
+    background-attachment: fixed;
+}
+
+/* Espaciado superior */
+
+[data-testid="stMainBlockContainer"] {
+    padding-top: 4rem;
+}
+
+/* Separadores horizontales */
+
+[data-testid="stMainBlockContainer"] hr {
+    margin-top: 12px;
+    margin-bottom: 12px;
+}
+
+/* Ocultar botón de despliegue */
+
+.stDeployButton {
+    display: none;
+}
+
+
+/* ==================================================
+   4. TIPOGRAFÍA
+   ================================================== */
+
+.titulo-principal {
+    font-size: clamp(28px, 3.5vw, 48px);
+    font-weight: 800;
+    line-height: 1.1;
+    text-align: center;
+}
+
+.texto-destacado {
+    color: var(--color-primario);
+    text-align: center;
+}
+
+.descripcion {
+    font-size: clamp(16px, 1.5vw, 18px);
+    line-height: 1.6;
+    color: var(--color-secundario);
+    text-align: center;
+}
+
+
+/* ==================================================
+   5. ENCABEZADO Y NAVEGACIÓN
+   ================================================== */
+
+/* Identidad de MargenPro */
+
+.marca h2 {
+    font-size: 40px;
+    font-weight: 800;
+    font-style: italic;
+    letter-spacing: -1.5px;
+    line-height: 1;
+    margin: 0;
+    padding: 0;
+}
+
+.marca span {
+    color: var(--color-primario);
+}
+
+.marca p {
+    font-size: 15px;
+    color: var(--color-secundario);
+    line-height: 1.2;
+    margin: 0;
+    padding: 0;
+}
+
+/* Control de navegación */
+
+button[data-variant="segmented_control"] {
+    border-radius: var(--radio-borde);
+    background-color: transparent;
+    border: none;
+    font-weight: 600;
+    min-height: 42px;
+    transition: background-color 0.2s ease,
+                color 0.2s ease;
+}
+
+/* Opción seleccionada */
+
+button[data-variant="segmented_control"][aria-checked="true"] {
+    background-color: var(--color-primario);
+    color: white;
+}
+
+/* Efecto hover */
+
+button[data-variant="segmented_control"][aria-checked="false"]:hover {
+    background-color: var(--color-hover-suave);
+    color: var(--color-primario);
+}
+
+
+
+
+/* ==================================================
+   6. PRESENTACIÓN PRINCIPAL
+   ================================================== */
+
+.presentacion-texto {
+    max-width: 900px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.presentacion-texto .titulo-principal {
+    margin: 0;
+    padding: 0;
+}
+
+.presentacion-texto .descripcion {
+    margin: 12px 0 0;
+}
+
+.st-key-presentacion,
+.st-key-presentacion_descuento {
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+/* Etiqueta de presentación */
+
+.etiqueta-presentacion {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 8px 16px;
+    border-radius: 50px;
+    background-color: light-dark(#EFF6FF, #1E293B);
+    color: var(--color-primario);
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+
+.etiqueta-presentacion span {
+    font-family: "Material Symbols Rounded";
+    font-feature-settings: "liga";
+    font-size: 20px;
+    font-weight: normal;
+    line-height: 1;
+}
+
+
+/* ==================================================
+   7. TARJETAS FLOTANTES
+   ================================================== */
+
+/* Contenedor de tarjetas */
+
+.tarjetas-flotantes {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    gap: 24px;
+    width: 100%;
+    max-width: 900px;
+    margin: 30px auto;
+}
+
+/* Estilos compartidos */
+
+.tarjeta-flotante {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    flex: 1;
+    min-width: 0;
+    min-height: 130px;
+    box-sizing: border-box;
+    border-radius: var(--radio-borde);
+    padding: 24px;
+    color: white;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
+    animation: flotar 4s ease-in-out infinite;
+}
+
+.tarjeta-flotante p {
+    font-size: 16px;
+    font-weight: 500;
+    margin: 0;
+}
+
+.tarjeta-flotante h3 {
+    font-size: 30px;
+    font-weight: 500;
+    color: inherit;
+    margin: 0;
+    padding: 0;
+}
+
+/* Iconos y contenido */
+
+.icono-tarjeta {
+    font-family: "Material Symbols Rounded";
+    font-size: 48px;
+    font-weight: normal;
+    font-style: normal;
+    font-feature-settings: "liga";
+    flex-shrink: 0;
+    line-height: 1;
+    color: inherit;
+}
+
+.contenido-tarjeta {
+    text-align: left;
+}
+
+/* Variante azul */
+
+.tarjeta-precio {
+    background-color: light-dark(#DBEAFE, #1E3A5F);
+    color: light-dark(#1E3A8A, #93C5FD);
+    animation-delay: 0s;
+}
+
+/* Variante verde */
+
+.tarjeta-ganancia {
+    background-color: light-dark(#DCFCE7, #14532D);
+    color: light-dark(#15803D, #4ADE80);
+}
+
+/* Variante índigo */
+
+.tarjeta-margen {
+    background-color: light-dark(#E0E7FF, #1E293B);
+    color: light-dark(#1E3A8A, #CBD5E1);
+}
+
+
+/* ==================================================
+   8. CONTENEDORES DE CALCULADORAS
+   ================================================== */
+
+/* Paneles principales */
+
+.st-key-panel_precio,
+.st-key-panel_descuento {
+    width: 100%;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+/* Contenedores internos */
+
+.st-key-contenedor_precio,
+.st-key-contenedor_descuento {
+    border-radius: var(--radio-borde);
+    padding: var(--espaciado);
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+}
+
+
+/* ==================================================
+   9. CAMPOS DE ENTRADA
+   ================================================== */
+
+/* Apariencia de los campos numéricos */
+
+.stNumberInput [data-baseweb="input"] {
+    border-radius: var(--radio-borde);
+    min-height: 52px;
+    border: 1px solid var(--color-borde);
+    transition: border-color 0.2s ease;
+}
+
+/* Campo seleccionado */
+
+.stNumberInput [data-baseweb="input"]:focus-within {
+    border-color: var(--color-primario);
+}
+
+/* Valores numéricos */
+
+.stNumberInput input {
+    font-size: 20px;
+    font-weight: 600;
+}
+
+/* Símbolo monetario */
+
+.st-key-costo_producto [data-testid="stNumberInputContainer"]::before,
+.st-key-precio_descuento [data-testid="stNumberInputContainer"]::before {
+    content: "$";
+    color: var(--color-secundario);
+    padding-left: var(--espaciado);
+    font-weight: 600;
+    align-self: center;
+    font-size: 18px;
+}
+
+/* Símbolo de porcentaje */
+
+.st-key-margen_ganancia [data-testid="stNumberInputContainer"]::after,
+.st-key-markup [data-testid="stNumberInputContainer"]::after,
+.st-key-porcentaje_descuento [data-testid="stNumberInputContainer"]::after {
+    content: "%";
+    color: var(--color-secundario);
+    padding-right: var(--espaciado);
+    font-weight: 600;
+    align-self: center;
+    font-size: 18px;
+}
+
+/* Ocultar botones de incremento y decremento */
+
+.stNumberInput [data-testid="stNumberInputStepDown"],
+.stNumberInput [data-testid="stNumberInputStepUp"] {
+    display: none;
+}
+
+/* Etiquetas e iconos de ayuda */
+
+.stNumberInput [data-testid="stWidgetLabel"] {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 6px;
+}
+
+.stNumberInput [data-testid="stWidgetLabel"] > div {
+    flex: 0 0 auto;
+    margin-left: 0;
+}
+
+.stNumberInput [data-testid="stWidgetLabel"] p {
+    font-size: 16px;
+    font-weight: 500;
+}
+
+
+/* ==================================================
+   10. BOTONES
+   ================================================== */
+
+.stButton button {
+    border-radius: var(--radio-borde);
+    background-color: var(--color-primario);
+    min-height: 52px;
+    font-weight: 600;
+    color: white;
+    border: none;
+    transition: background-color 0.3s ease-in-out 0.1s;
+}
+
+.stButton button:hover {
+    background-color: var(--color-primario-hover);
+}
+
+/* Texto del botón */
+
+.stButton button p {
+    font-size: 18px;
+    font-weight: 600;
+}
+
+/* Icono del botón */
+
+.stButton button svg {
+    width: 22px;
+    height: 22px;
+}
+
+
+/* ==================================================
+   11. PANEL DE RESULTADOS
+   ================================================== */
+
+/* Apariencia general de las métricas */
+
+.st-key-panel_resultados_precios [data-testid="stMetric"],
+.st-key-panel_resultados_descuentos [data-testid="stMetric"] {
+    min-height: 116px;
+    border-radius: var(--radio-borde);
+    padding: var(--espaciado);
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+/* Etiquetas de resultados */
+
+[data-testid="stMetricLabel"] {
+    justify-content: center;
+}
+
+[data-testid="stMetricLabel"] p {
+    font-size: 14px;
+    font-weight: 500;
+}
+
+/* Valores de resultados */
+
+[data-testid="stMetricValue"] {
+    text-align: center;
+}
+
+[data-testid="stMetricValue"] p {
+    font-size: 24px;
+    font-weight: 600;
+    text-align: center;
+}
+
+/* Resultados azules: precios */
+
+.stMetric:has(button[aria-label="Help for Precio de venta"]),
+.stMetric:has(button[aria-label="Help for Precio final"]) {
+    background-color: light-dark(#DBEAFE, #1E3A5F);
+    border: none;
+}
+
+.stMetric:has(button[aria-label="Help for Precio de venta"]) p,
+.stMetric:has(button[aria-label="Help for Precio final"]) p {
+    color: light-dark(#1D4ED8, #93C5FD);
+}
+
+/* Resultados verdes: ganancias y ahorro */
+
+.stMetric:has(button[aria-label="Help for Ganancia"]),
+.stMetric:has(button[aria-label="Help for Valor del descuento"]) {
+    background-color: light-dark(#DCFCE7, #14532D);
+    border: none;
+}
+
+.stMetric:has(button[aria-label="Help for Ganancia"]) p,
+.stMetric:has(button[aria-label="Help for Valor del descuento"]) p {
+    color: light-dark(#15803D, #4ADE80);
+}
+
+/* Resultados índigo: porcentajes */
+
+.stMetric:has(button[aria-label="Help for Margen"]),
+.stMetric:has(button[aria-label="Help for Markup"]),
+.stMetric:has(button[aria-label="Help for Descuento aplicado"]) {
+    background-color: light-dark(#E0E7FF, #1E293B);
+    border: none;
+}
+
+.stMetric:has(button[aria-label="Help for Margen"]) p,
+.stMetric:has(button[aria-label="Help for Markup"]) p,
+.stMetric:has(button[aria-label="Help for Descuento aplicado"]) p {
+    color: light-dark(#3730A3, #CBD5E1);
+}
+
+
+/* ==================================================
+   12. CONTENIDO EDUCATIVO
+   ================================================== */
+
+.stExpander {
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+
+/* ==================================================
+   13. ANIMACIONES
+   ================================================== */
+
+@keyframes flotar {
+    0%, 100% {
+        transform: translateY(0) scale(1);
+        box-shadow: 0 8px 15px rgba(0, 0, 0, 0.12);
+    }
+
+    50% {
+        transform: translateY(-5px) scale(1.02);
+        box-shadow: 0 18px 28px rgba(0, 0, 0, 0.24);
+    }
+}
+
+
+/* ==================================================
+   14. DISEÑO RESPONSIVE
+   ================================================== */
+
+@media (max-width: 640px) {
+
+    .tarjetas-flotantes {
+        flex-direction: column;
+        gap: 16px;
+    }
+
+    .tarjeta-flotante {
+        width: 100%;
+    }
+}
