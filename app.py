@@ -365,6 +365,30 @@ def presentacion_descuento():
     """)
 
 
+def mostrar_footer():
+    st.html("""
+        <footer class="footer">
+            <p class="footer-marca">ExeTech | Soluciones tecnológicas.</p>
+            <p class="footer-autor">Desarrollado por Exequiel Salinas</p>
+            <p class="footer-frase">Creando soluciones simples para problemas reales</p>
+            <div class="footer-redes">
+                <a href="https://wa.me/5492615791020?text=Hola%2C%20te%20conoc%C3%AD%20a%20trav%C3%A9s%20de%20MargenPro"
+                target="_blank" rel="noopener noreferrer" class="link-wsp">
+                <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
+                    WhatsApp
+                </a>
+                <a href="https://www.instagram.com/exe_tech29/"
+                target="_blank" rel="noopener noreferrer" class="link-instagram">
+                <i class="fa-brands fa-instagram" aria-hidden="true"></i>
+                    @exe_tech29
+                </a>
+            </div>
+            <p class="footer-copyright">© 2026 ExeTech · MargenPro</p>
+            
+            
+        </footer>
+    """)
+
 def main():
     """Coordina la navegación y las funcionalidades de MargenPro."""
 
@@ -385,6 +409,8 @@ def main():
         st.divider()
 
         informacion_descuento()
+
+    mostrar_footer()
 
 
 if __name__ == "__main__":

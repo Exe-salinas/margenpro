@@ -95,7 +95,23 @@ Durante su desarrollo puse en práctica:
 
 ## Estado del proyecto
 
-Versión 1.0 — Desarrollo inicial finalizado.
+Versión 1.0.1 — Estable y publicada.
+
+## Historial de versiones
+
+### v1.0.1 — 29/12/2026
+- Incorporación del footer con la identidad de ExeTech.
+- Enlaces de contacto a WhatsApp e Instagram.
+- Incorporación de iconos de Font Awesome.
+- Mejoras visuales y animaciones CSS.
+- Sin modificaciones en la lógica de cálculo.
+
+### v1.0.0 — 26/12/2026
+- Lanzamiento inicial de MargenPro.
+- Calculadora de precios de venta mediante Margen y Markup.
+- Calculadora de descuentos.
+- Interfaz adaptable a dispositivos móviles.
+- Compatibilidad con modo claro y oscuro.
 
 ## Aplicación online
 
